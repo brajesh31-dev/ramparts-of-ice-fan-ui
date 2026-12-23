@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-deadline-days",
+  "version": "0.1.0",
+  "description": "Compare two chosen study dates with an exact calendar-day difference, handling overdue dates and leap years.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "deadline-days.css",
+    "deadline-days.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "deadline-days"
+  }
+}
