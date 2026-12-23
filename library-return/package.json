@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-library-return",
+  "version": "0.1.0",
+  "description": "Calculate the fictional return deadline from a checkout date and selected loan duration, plus a modeled renewal, including leap-day and year rollover.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "library-return.css",
+    "library-return.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "library-return"
+  }
+}
