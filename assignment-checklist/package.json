@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-assignment-checklist",
+  "version": "0.1.0",
+  "description": "Create fictional class tasks and track completion, filter unfinished items and export the real checklist.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "assignment-checklist.css",
+    "assignment-checklist.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "assignment-checklist"
+  }
+}
