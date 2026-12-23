@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-reading-tabs",
+  "version": "0.1.0",
+  "description": "Mark a current reading location in a fictional notebook with three named chapter tabs, jump to saved points and export them.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-tabs.css",
+    "reading-tabs.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "reading-tabs"
+  }
+}
