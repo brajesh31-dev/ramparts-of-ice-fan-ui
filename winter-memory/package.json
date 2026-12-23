@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-winter-memory",
+  "version": "0.1.0",
+  "description": "Find matching fictional winter symbols by revealing pairs, count attempts and preserve matched cards until reset.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "winter-memory.css",
+    "winter-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "winter-memory"
+  }
+}
