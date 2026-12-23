@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-library-browser",
+  "version": "0.1.0",
+  "description": "Search a fictional school library by title and shelf, sort by page count, and inspect the selected book\u2019s details.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "library-browser.css",
+    "library-browser.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "library-browser"
+  }
+}
