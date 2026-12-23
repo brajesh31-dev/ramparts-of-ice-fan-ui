@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-activity-poll",
+  "version": "0.1.0",
+  "description": "Compare a fictional group\u2019s preferences for three school activities using editable anonymous sample votes and a live tally; no collection of real personal data.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "activity-poll.css",
+    "activity-poll.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "activity-poll"
+  }
+}
