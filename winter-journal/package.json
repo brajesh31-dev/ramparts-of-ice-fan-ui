@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-winter-journal",
+  "version": "0.1.0",
+  "description": "Create and edit fictional journal entries, remove and restore them, then export a local structured record. The session is not shared or stored online.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "winter-journal.css",
+    "winter-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "winter-journal"
+  }
+}
