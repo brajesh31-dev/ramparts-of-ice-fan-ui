@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-meeting-overlap",
+  "version": "0.1.0",
+  "description": "Check a fictional study meeting\u2019s start and duration against fixed classroom events, calculating exact intersecting time intervals.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "meeting-overlap.css",
+    "meeting-overlap.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "meeting-overlap"
+  }
+}
