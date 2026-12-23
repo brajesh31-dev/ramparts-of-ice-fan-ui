@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-locker-kit",
+  "version": "0.1.0",
+  "description": "Arrange fictional school-supply tokens in six locker slots, enforce unique item placement and undo the last change.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "locker-kit.css",
+    "locker-kit.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "locker-kit"
+  }
+}
