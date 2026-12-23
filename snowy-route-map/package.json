@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-snowy-route-map",
+  "version": "0.1.0",
+  "description": "Find the fewest-hop route between fictional school landmarks on an illustrative map and close a hallway to see a different route.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "snowy-route-map.css",
+    "snowy-route-map.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "snowy-route-map"
+  }
+}
