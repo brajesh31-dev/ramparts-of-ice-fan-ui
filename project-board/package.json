@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-project-board",
+  "version": "0.1.0",
+  "description": "Move fictional group-project tasks across planned, working and finished columns, keep completed counts and undo the last move.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "project-board.css",
+    "project-board.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "project-board"
+  }
+}
