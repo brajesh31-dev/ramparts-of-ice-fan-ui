@@ -1,0 +1,3 @@
+# The Ramparts of Ice visual language
+
+Mist-blue, slate, lavender and peach stationery with crisp school diary panels and warm paper accents. Each chapter features an original fan-inspired illustration plus a live model that responds to local state. Classroom plans, fictional study records and conversation prompts are not clinical assessment; no invasive profiling or real student data., and the printed school records contain only fictional entries. Reversible actions, keyboard-operable controls, safe text rendering, no external requests and responsive layouts support 930, 390 and 320 px widths. Local exports are user-triggered.
