@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-temperature-card",
+  "version": "0.1.0",
+  "description": "Convert a chosen illustrative Celsius or Fahrenheit value using exact arithmetic and update the model thermometer; not a real weather reading.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "temperature-card.css",
+    "temperature-card.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "temperature-card"
+  }
+}
