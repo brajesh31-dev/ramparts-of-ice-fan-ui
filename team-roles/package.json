@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-team-roles",
+  "version": "0.1.0",
+  "description": "Assign four unique project roles to fictional classmates with a maximum of two roles per person; move roles and undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "team-roles.css",
+    "team-roles.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "team-roles"
+  }
+}
