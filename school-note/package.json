@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-school-note",
+  "version": "0.1.0",
+  "description": "Compose fictional school stationery, adjust type size and alignment, and download actual plain text; no messaging or real contact.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-note.css",
+    "school-note.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "school-note"
+  }
+}
