@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-flashcard-review",
+  "version": "0.1.0",
+  "description": "Review fictional vocabulary flashcards, reveal the answer, mark understood or revisit, and show session completion.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flashcard-review.css",
+    "flashcard-review.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "flashcard-review"
+  }
+}
