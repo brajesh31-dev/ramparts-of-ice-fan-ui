@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-icebreaker-deck",
+  "version": "0.1.0",
+  "description": "Build and reorder a small deck of fictional club conversation starters; hide or reveal answers and export the exact deck.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "icebreaker-deck.css",
+    "icebreaker-deck.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "icebreaker-deck"
+  }
+}
