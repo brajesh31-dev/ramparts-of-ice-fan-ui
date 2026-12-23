@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/ramparts-club-poster",
+  "version": "0.1.0",
+  "description": "Compose a fictional school club poster with heading, accent color and alignment; export the exact SVG layout.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "club-poster.css",
+    "club-poster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
+    "directory": "club-poster"
+  }
+}
