@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "component": "winter-memory",
+  "scenario": "Source-specific Winter Memory native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "0/4 pairs \u00b7 0 attempts"
+    },
+    {
+      "kind": "count",
+      "selector": "#board button",
+      "expected": 8
+    },
+    {
+      "kind": "disabled",
+      "selector": "#hide",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        },
+        {
+          "kind": "disabled",
+          "selector": "#board button:first-child",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs \u00b7 1 attempts"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#board button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "disabled",
+          "selector": "#hide",
+          "expected": false
+        },
+        {
+          "kind": "count",
+          "selector": "#board button:disabled",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#hide"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "1/4 pairs \u00b7 2 attempts"
+        },
+        {
+          "kind": "count",
+          "selector": "#board button:disabled",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0/4 pairs \u00b7 0 attempts"
+        },
+        {
+          "kind": "count",
+          "selector": "#board button:disabled",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}
