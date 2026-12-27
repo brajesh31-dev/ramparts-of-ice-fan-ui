@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "component": "school-note",
+  "scenario": "Source-specific School Note native DOM transitions",
+  "initial": [
+    {
+      "kind": "count",
+      "selector": "#body",
+      "expected": 1
+    },
+    {
+      "kind": "count",
+      "selector": "#summary",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper club"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#heading",
+          "expected": "Paper club"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Paper note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "22"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "center"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#message",
+        "value": "Paper\nCard"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARACTERS"
+        }
+      ]
+    }
+  ]
+}
