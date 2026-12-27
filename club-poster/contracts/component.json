@@ -1,0 +1,121 @@
+{
+  "component": "club-poster",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-club-poster",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "value": "Art afternoon",
+        "maxlength": "20"
+      }
+    },
+    "day": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-23"
+      }
+    },
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#6b89b8",
+          "label": "Mist blue"
+        },
+        {
+          "value": "#936f9d",
+          "label": "Lavender"
+        },
+        {
+          "value": "#a56864",
+          "label": "Peach"
+        }
+      ]
+    },
+    "align": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "middle",
+          "label": "Center"
+        },
+        {
+          "value": "start",
+          "label": "Left"
+        },
+        {
+          "value": "end",
+          "label": "Right"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "poster": {
+      "tag": "svg",
+      "attributes": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewbox": "0 0 300 240"
+      }
+    },
+    "bg": {
+      "tag": "rect",
+      "attributes": {
+        "width": "300",
+        "height": "240",
+        "fill": "#6b89b8"
+      }
+    },
+    "title": {
+      "tag": "text",
+      "attributes": {
+        "x": "150",
+        "y": "110",
+        "font-size": "24",
+        "text-anchor": "middle"
+      }
+    },
+    "date": {
+      "tag": "text",
+      "attributes": {
+        "x": "150",
+        "y": "160",
+        "font-size": "16",
+        "text-anchor": "middle"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "input: mirror title",
+    "day": "input: mirror fictional date",
+    "color": "input: background fill",
+    "align": "input: set SVG text anchor and x",
+    "save": "click: existing local SVG request"
+  },
+  "runtime": "club-poster.js",
+  "illustration": "assets/club-poster.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
