@@ -1,0 +1,93 @@
+{
+  "component": "school-note",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-school-note",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "value": "School club reminder",
+        "maxlength": "35"
+      }
+    },
+    "message": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "160"
+      }
+    },
+    "size": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "14",
+        "max": "28",
+        "value": "18"
+      }
+    },
+    "align": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "left",
+          "label": "left"
+        },
+        {
+          "value": "center",
+          "label": "center"
+        },
+        {
+          "value": "right",
+          "label": "right"
+        }
+      ]
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "note": {
+      "tag": "article",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "heading": {
+      "tag": "h2",
+      "attributes": {}
+    },
+    "body": {
+      "tag": "p",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "title": "input: mirror heading",
+    "message": "input: mirror body/count",
+    "size": "input: CSS font size",
+    "align": "input: text alignment",
+    "save": "click: existing plaintext request"
+  },
+  "runtime": "school-note.js",
+  "illustration": "assets/school-note.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
