@@ -1,0 +1,110 @@
+{
+  "component": "snowy-route-map",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-snowy-route-map",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "from": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Gate",
+          "label": "Gate"
+        },
+        {
+          "value": "Hall",
+          "label": "Hall"
+        },
+        {
+          "value": "Library",
+          "label": "Library"
+        },
+        {
+          "value": "Club",
+          "label": "Club"
+        },
+        {
+          "value": "Classroom",
+          "label": "Classroom"
+        }
+      ]
+    },
+    "to": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Classroom",
+          "label": "Classroom"
+        },
+        {
+          "value": "Gate",
+          "label": "Gate"
+        },
+        {
+          "value": "Hall",
+          "label": "Hall"
+        },
+        {
+          "value": "Library",
+          "label": "Library"
+        },
+        {
+          "value": "Club",
+          "label": "Club"
+        }
+      ]
+    },
+    "closed": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "map": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 320 240"
+      }
+    },
+    "edges": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "nodes": {
+      "tag": "g",
+      "attributes": {}
+    },
+    "route": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "from": "change: select fictional start label",
+    "to": "change: select fictional end label",
+    "closed": "change: toggle one toy connection"
+  },
+  "runtime": "snowy-route-map.js",
+  "illustration": "assets/snowy-route-map.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
