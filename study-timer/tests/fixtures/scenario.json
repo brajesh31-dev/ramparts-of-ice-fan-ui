@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "component": "study-timer",
+  "sourceSha256": "5a8dd19a5390392390a6e0763a7c021154dd44a5baeefc339b0c7fc5f70b27c6",
+  "scenario": "Sample durations30/60/120 seconds; monotonic deadline while running, Pause stores remaining, reset restarts chosen duration without actual scheduling. Periodic visual tick 50ms continues even paused, readout rounds one decimal. Start and duration disabled while running, Pause disabled idle; zero COMPLETE. Visual only with no audio/notification. New fixture tests deterministic duration/reset, not wall-time timing.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "READY / PAUSED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#duration",
+        "value": "60"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "60.0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "READY / PAUSED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#duration",
+        "value": "120"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "120.0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#duration",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#readout",
+          "expected": "30.0"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
