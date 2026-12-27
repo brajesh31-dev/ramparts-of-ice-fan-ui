@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "component": "reading-tabs",
+  "sourceSha256": "292a6dfad2d0217cd3106535ef922666a2387a3ff640aef31afcf820f10f3a63",
+  "scenario": "Current page1–100 and chosen color. Save sets one position per color, overwrites same-color position without increasing count. Jump disabled until selected tab saved; Jump changes current page only. Export local JSON color/page map (not exercised). No book data syncing or actual records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SAVED TABS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mark"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SAVED TABS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "50"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#page-label",
+          "expected": "Page 50/100"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#mark"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SAVED TABS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "75"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#page-label",
+          "expected": "Page 75/100"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#jump"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#page-label",
+          "expected": "Page 50/100"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
