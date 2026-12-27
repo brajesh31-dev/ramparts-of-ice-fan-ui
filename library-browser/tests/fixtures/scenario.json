@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "component": "library-browser",
+  "scenario": "Source-specific Library Browser native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "5 BOOKS"
+    },
+    {
+      "kind": "text",
+      "selector": "#detail",
+      "expected": "Select a book."
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#books button:first-child"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Algebra notes \u00b7 Study shelf \u00b7 40 pages"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#shelf",
+        "value": "Study"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#order",
+        "value": "pages"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#books button:first-child",
+          "expected": "Algebra notes"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#query",
+        "value": "unmatched"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 BOOKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Algebra notes \u00b7 Study shelf \u00b7 40 pages"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 BOOKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#detail",
+          "expected": "Select a book."
+        }
+      ]
+    }
+  ]
+}
