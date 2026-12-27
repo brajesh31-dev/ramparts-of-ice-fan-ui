@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "component": "locker-kit",
+  "scenario": "Source-specific Locker Kit native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2/6 FILLED"
+    },
+    {
+      "kind": "count",
+      "selector": "#locker button",
+      "expected": 6
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#locker button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Item already in another slot."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#item",
+        "value": "Pencil case"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#locker button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/6 FILLED"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Item already in another slot."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3/6 FILLED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/6 FILLED"
+        }
+      ]
+    }
+  ]
+}
