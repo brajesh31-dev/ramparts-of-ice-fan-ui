@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "activity-poll",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "activity-poll.js",
+    "style": "activity-poll.css",
+    "art": "assets/activity-poll.webp",
+    "sha256": {
+      "index.html": "51b71d465c4fef1ddce7c7193f0935347e3cc4407f1f66348f4a5f4d0dbc9764",
+      "activity-poll.js": "c75dca381f0f286f2c0fb505d498aa6cfbf9d2cf2680647598a883cd791a4f0f",
+      "activity-poll.css": "70c27ec9daf6c29c4890a29492f95aa071511ca800d48a50170dfd7fd7f37a5c",
+      "assets/activity-poll.webp": "51df6f00337cbe2fbf7006a37bef7467bf897b61fec66c983832809bccce7b0b"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-activity-poll",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#choice",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "choice"
+      }
+    },
+    {
+      "selector": "#vote",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "vote"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tally",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tally",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#winner",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "winner",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed three choices and initial two model votes; Add appends chosen value, duplicates allowed, Undo pops latest incl initial votes, Reset restores two. Tally shows leading category or tie among equal max; if none No votes. No actual poll, identity, fairness, election or voting service."
+}
