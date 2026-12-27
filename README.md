@@ -36,35 +36,35 @@ The five actual gallery categories:
 
 ## Components
 
-All source pages and 26 existing illustration references are preserved. Proposed package identities do not assert publication; Team Roles and Club Roster remain source-only due named data.
+All source pages and 26 existing illustration references are preserved. 23 individual original-code GitHub versions and the umbrella have been verified; Team Roles and Club Roster remain source-only due named data.
 
-| Group | Chapter and source art | Functional model | Proposed strict v0.1.0 |
+| Group | Chapter and source art | Functional model | Verified GitHub strict v0.1.0 |
 |---|---|---|---|
-| Classroom plans | ![Existing Project Board illustration](project-board/assets/project-board.webp) [Project Board](project-board/) | Move fictional group-project tasks across planned, working and finished columns, keep completed counts and undo the last move. | @brajesh31-dev/ramparts-project-board@0.1.0 candidate |
+| Classroom plans | ![Existing Project Board illustration](project-board/assets/project-board.webp) [Project Board](project-board/) | Move fictional group-project tasks across planned, working and finished columns, keep completed counts and undo the last move. | @brajesh31-dev/ramparts-project-board@0.1.0 (GitHub verified) |
 | Classroom plans | ![Existing Team Roles illustration](team-roles/assets/team-roles.webp) [Team Roles](team-roles/) | Assign four unique project roles to fictional classmates with a maximum of two roles per person; move roles and undo. | Source-only (named runtime) |
-| Classroom plans | ![Existing Study Timetable illustration](study-timetable/assets/study-timetable.webp) [Study Timetable](study-timetable/) | Reserve a fictional weekly study slot and release it, with real duplicate-slot validation. | @brajesh31-dev/ramparts-study-timetable@0.1.0 candidate |
-| Classroom plans | ![Existing Deadline Days illustration](deadline-days/assets/deadline-days.webp) [Deadline Days](deadline-days/) | Compare two chosen study dates with an exact calendar-day difference, handling overdue dates and leap years. | @brajesh31-dev/ramparts-deadline-days@0.1.0 candidate |
-| Classroom plans | ![Existing Meeting Overlap illustration](meeting-overlap/assets/meeting-overlap.webp) [Meeting Overlap](meeting-overlap/) | Check a fictional study meeting’s start and duration against fixed classroom events, calculating exact intersecting time intervals. | @brajesh31-dev/ramparts-meeting-overlap@0.1.0 candidate |
-| Study desk | ![Existing Flashcard Review illustration](flashcard-review/assets/flashcard-review.webp) [Flashcard Review](flashcard-review/) | Review fictional vocabulary flashcards, reveal the answer, mark understood or revisit, and show session completion. | @brajesh31-dev/ramparts-flashcard-review@0.1.0 candidate |
-| Study desk | ![Existing Study Timer illustration](study-timer/assets/study-timer.webp) [Study Timer](study-timer/) | Use a local model study timer with start, pause and reset, showing remaining time and a real progress ring. | @brajesh31-dev/ramparts-study-timer@0.1.0 candidate |
-| Study desk | ![Existing Assignment Checklist illustration](assignment-checklist/assets/assignment-checklist.webp) [Assignment Checklist](assignment-checklist/) | Create fictional class tasks and track completion, filter unfinished items and export the real checklist. | @brajesh31-dev/ramparts-assignment-checklist@0.1.0 candidate |
-| Study desk | ![Existing Study Segments illustration](study-segments/assets/study-segments.webp) [Study Segments](study-segments/) | Record completed model study blocks for three subjects, show per-subject and total progress, and undo the most recent block. | @brajesh31-dev/ramparts-study-segments@0.1.0 candidate |
-| Study desk | ![Existing Reading Tabs illustration](reading-tabs/assets/reading-tabs.webp) [Reading Tabs](reading-tabs/) | Mark a current reading location in a fictional notebook with three named chapter tabs, jump to saved points and export them. | @brajesh31-dev/ramparts-reading-tabs@0.1.0 candidate |
-| Friendship activities | ![Existing Conversation Cards illustration](conversation-cards/assets/conversation-cards.webp) [Conversation Cards](conversation-cards/) | Browse harmless neutral fictional prompts by category, move forward and back through the list, and save favorite prompts locally within the session. | @brajesh31-dev/ramparts-conversation-cards@0.1.0 candidate |
-| Friendship activities | ![Existing Icebreaker Deck illustration](icebreaker-deck/assets/icebreaker-deck.webp) [Icebreaker Deck](icebreaker-deck/) | Build and reorder a small deck of fictional club conversation starters; hide or reveal answers and export the exact deck. | @brajesh31-dev/ramparts-icebreaker-deck@0.1.0 candidate |
-| Friendship activities | ![Existing Activity Poll illustration](activity-poll/assets/activity-poll.webp) [Activity Poll](activity-poll/) | Compare a fictional group’s preferences for three school activities using editable anonymous sample votes and a live tally; no collection of real personal data. | @brajesh31-dev/ramparts-activity-poll@0.1.0 candidate |
-| Friendship activities | ![Existing Club Poster illustration](club-poster/assets/club-poster.webp) [Club Poster](club-poster/) | Compose a fictional school club poster with heading, accent color and alignment; export the exact SVG layout. | @brajesh31-dev/ramparts-club-poster@0.1.0 candidate |
+| Classroom plans | ![Existing Study Timetable illustration](study-timetable/assets/study-timetable.webp) [Study Timetable](study-timetable/) | Reserve a fictional weekly study slot and release it, with real duplicate-slot validation. | @brajesh31-dev/ramparts-study-timetable@0.1.0 (GitHub verified) |
+| Classroom plans | ![Existing Deadline Days illustration](deadline-days/assets/deadline-days.webp) [Deadline Days](deadline-days/) | Compare two chosen study dates with an exact calendar-day difference, handling overdue dates and leap years. | @brajesh31-dev/ramparts-deadline-days@0.1.0 (GitHub verified) |
+| Classroom plans | ![Existing Meeting Overlap illustration](meeting-overlap/assets/meeting-overlap.webp) [Meeting Overlap](meeting-overlap/) | Check a fictional study meeting’s start and duration against fixed classroom events, calculating exact intersecting time intervals. | @brajesh31-dev/ramparts-meeting-overlap@0.1.0 (GitHub verified) |
+| Study desk | ![Existing Flashcard Review illustration](flashcard-review/assets/flashcard-review.webp) [Flashcard Review](flashcard-review/) | Review fictional vocabulary flashcards, reveal the answer, mark understood or revisit, and show session completion. | @brajesh31-dev/ramparts-flashcard-review@0.1.0 (GitHub verified) |
+| Study desk | ![Existing Study Timer illustration](study-timer/assets/study-timer.webp) [Study Timer](study-timer/) | Use a local model study timer with start, pause and reset, showing remaining time and a real progress ring. | @brajesh31-dev/ramparts-study-timer@0.1.0 (GitHub verified) |
+| Study desk | ![Existing Assignment Checklist illustration](assignment-checklist/assets/assignment-checklist.webp) [Assignment Checklist](assignment-checklist/) | Create fictional class tasks and track completion, filter unfinished items and export the real checklist. | @brajesh31-dev/ramparts-assignment-checklist@0.1.0 (GitHub verified) |
+| Study desk | ![Existing Study Segments illustration](study-segments/assets/study-segments.webp) [Study Segments](study-segments/) | Record completed model study blocks for three subjects, show per-subject and total progress, and undo the most recent block. | @brajesh31-dev/ramparts-study-segments@0.1.0 (GitHub verified) |
+| Study desk | ![Existing Reading Tabs illustration](reading-tabs/assets/reading-tabs.webp) [Reading Tabs](reading-tabs/) | Mark a current reading location in a fictional notebook with three named chapter tabs, jump to saved points and export them. | @brajesh31-dev/ramparts-reading-tabs@0.1.0 (GitHub verified) |
+| Friendship activities | ![Existing Conversation Cards illustration](conversation-cards/assets/conversation-cards.webp) [Conversation Cards](conversation-cards/) | Browse harmless neutral fictional prompts by category, move forward and back through the list, and save favorite prompts locally within the session. | @brajesh31-dev/ramparts-conversation-cards@0.1.0 (GitHub verified) |
+| Friendship activities | ![Existing Icebreaker Deck illustration](icebreaker-deck/assets/icebreaker-deck.webp) [Icebreaker Deck](icebreaker-deck/) | Build and reorder a small deck of fictional club conversation starters; hide or reveal answers and export the exact deck. | @brajesh31-dev/ramparts-icebreaker-deck@0.1.0 (GitHub verified) |
+| Friendship activities | ![Existing Activity Poll illustration](activity-poll/assets/activity-poll.webp) [Activity Poll](activity-poll/) | Compare a fictional group’s preferences for three school activities using editable anonymous sample votes and a live tally; no collection of real personal data. | @brajesh31-dev/ramparts-activity-poll@0.1.0 (GitHub verified) |
+| Friendship activities | ![Existing Club Poster illustration](club-poster/assets/club-poster.webp) [Club Poster](club-poster/) | Compose a fictional school club poster with heading, accent color and alignment; export the exact SVG layout. | @brajesh31-dev/ramparts-club-poster@0.1.0 (GitHub verified) |
 | Friendship activities | ![Existing Club Roster illustration](club-roster/assets/club-roster.webp) [Club Roster](club-roster/) | Manage fictional club member aliases with unique names and selected roles, reject duplicate aliases and undo a removal. | Source-only (named runtime) |
-| School records | ![Existing Library Browser illustration](library-browser/assets/library-browser.webp) [Library Browser](library-browser/) | Search a fictional school library by title and shelf, sort by page count, and inspect the selected book’s details. | @brajesh31-dev/ramparts-library-browser@0.1.0 candidate |
-| School records | ![Existing Library Return illustration](library-return/assets/library-return.webp) [Library Return](library-return/) | Calculate the fictional return deadline from a checkout date and selected loan duration, plus a modeled renewal, including leap-day and year rollover. | @brajesh31-dev/ramparts-library-return@0.1.0 candidate |
-| School records | ![Existing Locker Kit illustration](locker-kit/assets/locker-kit.webp) [Locker Kit](locker-kit/) | Arrange fictional school-supply tokens in six locker slots, enforce unique item placement and undo the last change. | @brajesh31-dev/ramparts-locker-kit@0.1.0 candidate |
-| School records | ![Existing School Note illustration](school-note/assets/school-note.webp) [School Note](school-note/) | Compose fictional school stationery, adjust type size and alignment, and download actual plain text; no messaging or real contact. | @brajesh31-dev/ramparts-school-note@0.1.0 candidate |
-| School records | ![Existing Winter Journal illustration](winter-journal/assets/winter-journal.webp) [Winter Journal](winter-journal/) | Create and edit fictional journal entries, remove and restore them, then export a local structured record. The session is not shared or stored online. | @brajesh31-dev/ramparts-winter-journal@0.1.0 candidate |
-| Winter puzzles | ![Existing Snowflake Maker illustration](snowflake-maker/assets/snowflake-maker.webp) [Snowflake Maker](snowflake-maker/) | Create a simple decorative snowflake by rotating symmetric branches and vary branch count and length; export an original vector design. | @brajesh31-dev/ramparts-snowflake-maker@0.1.0 candidate |
-| Winter puzzles | ![Existing Snow Pattern Grid illustration](snow-pattern-grid/assets/snow-pattern-grid.webp) [Snow Pattern Grid](snow-pattern-grid/) | Fill a 4×4 pixel pattern by matching model row and column totals; undo any edit and verify a completed solution. | @brajesh31-dev/ramparts-snow-pattern-grid@0.1.0 candidate |
-| Winter puzzles | ![Existing Winter Memory illustration](winter-memory/assets/winter-memory.webp) [Winter Memory](winter-memory/) | Find matching fictional winter symbols by revealing pairs, count attempts and preserve matched cards until reset. | @brajesh31-dev/ramparts-winter-memory@0.1.0 candidate |
-| Winter puzzles | ![Existing Temperature Card illustration](temperature-card/assets/temperature-card.webp) [Temperature Card](temperature-card/) | Convert a chosen illustrative Celsius or Fahrenheit value using exact arithmetic and update the model thermometer; not a real weather reading. | @brajesh31-dev/ramparts-temperature-card@0.1.0 candidate |
-| Winter puzzles | ![Existing Snowy Route Map illustration](snowy-route-map/assets/snowy-route-map.webp) [Snowy Route Map](snowy-route-map/) | Fixed cartoon graph hop-count toy with one abstract connection toggle; no real geography, navigation or targeting. | @brajesh31-dev/ramparts-snowy-route-map@0.1.0 candidate |
+| School records | ![Existing Library Browser illustration](library-browser/assets/library-browser.webp) [Library Browser](library-browser/) | Search a fictional school library by title and shelf, sort by page count, and inspect the selected book’s details. | @brajesh31-dev/ramparts-library-browser@0.1.0 (GitHub verified) |
+| School records | ![Existing Library Return illustration](library-return/assets/library-return.webp) [Library Return](library-return/) | Calculate the fictional return deadline from a checkout date and selected loan duration, plus a modeled renewal, including leap-day and year rollover. | @brajesh31-dev/ramparts-library-return@0.1.0 (GitHub verified) |
+| School records | ![Existing Locker Kit illustration](locker-kit/assets/locker-kit.webp) [Locker Kit](locker-kit/) | Arrange fictional school-supply tokens in six locker slots, enforce unique item placement and undo the last change. | @brajesh31-dev/ramparts-locker-kit@0.1.0 (GitHub verified) |
+| School records | ![Existing School Note illustration](school-note/assets/school-note.webp) [School Note](school-note/) | Compose fictional school stationery, adjust type size and alignment, and download actual plain text; no messaging or real contact. | @brajesh31-dev/ramparts-school-note@0.1.0 (GitHub verified) |
+| School records | ![Existing Winter Journal illustration](winter-journal/assets/winter-journal.webp) [Winter Journal](winter-journal/) | Create and edit fictional journal entries, remove and restore them, then export a local structured record. The session is not shared or stored online. | @brajesh31-dev/ramparts-winter-journal@0.1.0 (GitHub verified) |
+| Winter puzzles | ![Existing Snowflake Maker illustration](snowflake-maker/assets/snowflake-maker.webp) [Snowflake Maker](snowflake-maker/) | Create a simple decorative snowflake by rotating symmetric branches and vary branch count and length; export an original vector design. | @brajesh31-dev/ramparts-snowflake-maker@0.1.0 (GitHub verified) |
+| Winter puzzles | ![Existing Snow Pattern Grid illustration](snow-pattern-grid/assets/snow-pattern-grid.webp) [Snow Pattern Grid](snow-pattern-grid/) | Fill a 4×4 pixel pattern by matching model row and column totals; undo any edit and verify a completed solution. | @brajesh31-dev/ramparts-snow-pattern-grid@0.1.0 (GitHub verified) |
+| Winter puzzles | ![Existing Winter Memory illustration](winter-memory/assets/winter-memory.webp) [Winter Memory](winter-memory/) | Find matching fictional winter symbols by revealing pairs, count attempts and preserve matched cards until reset. | @brajesh31-dev/ramparts-winter-memory@0.1.0 (GitHub verified) |
+| Winter puzzles | ![Existing Temperature Card illustration](temperature-card/assets/temperature-card.webp) [Temperature Card](temperature-card/) | Convert a chosen illustrative Celsius or Fahrenheit value using exact arithmetic and update the model thermometer; not a real weather reading. | @brajesh31-dev/ramparts-temperature-card@0.1.0 (GitHub verified) |
+| Winter puzzles | ![Existing Snowy Route Map illustration](snowy-route-map/assets/snowy-route-map.webp) [Snowy Route Map](snowy-route-map/) | Fixed cartoon graph hop-count toy with one abstract connection toggle; no real geography, navigation or targeting. | @brajesh31-dev/ramparts-snowy-route-map@0.1.0 (GitHub verified) |
 
 ## Worked chapter recipes
 
@@ -282,7 +282,7 @@ flowchart TD
   D --> E[Fictional local state]
   E --> F[Text, CSS or decorative SVG]
   E --> G[Optional local file definition]
-  H[Strict candidate archive] --> I[Actual installed JS and CSS]
+  H[Strict original-code archive] --> I[Actual installed JS and CSS]
   I --> J[Compatible isolated host document]
   J --> K[Exact response bytes and state evidence]
 ```
@@ -291,13 +291,13 @@ Strict consumers supply their own compatible labels, IDs, cleared visuals and lo
 
 ## Strict distribution
 
-Baseline ca5823adb6b9300f9ac8a2c553f7da641d837752. No historical releases or visible packages observed; original manifest version is not publication. Private source guards are planned for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not candidate proof.
+Baseline ca5823adb6b9300f9ac8a2c553f7da641d837752. At the original baseline no releases or visible packages were observed; original manifest version is not publication. Private source guards are enabled for all 26 illustrated manifests while retaining their names and versions. Source archive verifier expects illustrated HTML/WebP, not strict original-code distribution proof.
 
-Proposed strict v0.1.0: 23 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/ramparts-of-ice-fan-ui; Team Roles and Club Roster held source-only because named runtime values are coupled to model. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) imply 24 identities each, 72 offline archive variants once built and verified. Public npm staging deferred.
+Verified GitHub strict v0.1.0: 23 reviewed generic original JS/CSS pairs plus umbrella @brajesh31-dev/ramparts-of-ice-fan-ui; Team Roles and Club Roster held source-only because named runtime values are coupled to model. No rewriting to force eligibility. Three destination/scope forms (organization GitHub, personal npm, organization npm) contain 24 identities each, 72 offline-verified archive variants. Public npm staging deferred.
 
 Strict packages omit HTML, all source or neutral replacement art, examples, new source-side types, named franchise values, media/audio/tools/dependencies. Allow exact original eligible scripts/styles, approved code-focused docs/license/metadata only.
 
-When an actual verified archive exists, install in isolated consumer:
+For a verified release archive, install in isolated consumer:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
@@ -309,7 +309,7 @@ Existing suite defines all 25 chapters at 930, 390 and 320 CSS pixels (75 cases)
 
     TEST_ONLY=project-board,deadline-days,temperature-card node tools/test-components.cjs
 
-Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Do not claim source/browser, Pages, CodeQL/advisory, release or package verification from documentation. See [Testing](docs/TESTING.md).
+Source and archive/browser installed proof remain independent. Existing source offline archive verifier covers 26 art-bearing manifests; it is not strict candidate verification. Separate hosted verification and actual registry/release evidence are recorded below. See [Testing](docs/TESTING.md).
 
 Native labels and focus-visible styles, text count/validation, keyboard controls and reduced motion require actual review. Rebuilt project columns, roster rows, deck cards and puzzle cells may replace focused nodes; test after updates. A decorative temperature scale or hop count is not actual measurement or navigation. No certification. See [Accessibility](docs/ACCESSIBILITY.md).
 
@@ -318,10 +318,20 @@ Native labels and focus-visible styles, text count/validation, keyboard controls
 | Guide | Purpose |
 |---|---|
 | [Architecture](docs/ARCHITECTURE.md), [Installation](docs/INSTALLATION.md) | Native source and strict host |
-| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict candidate and independent evidence |
+| [Packages](docs/PACKAGES.md), [Release](docs/RELEASE.md) | Strict original-code and independent evidence |
 | [Testing](docs/TESTING.md), [Accessibility](docs/ACCESSIBILITY.md) | Native state and remaining limits |
 | [Security](SECURITY.md), [Privacy](PRIVACY.md) | Private reports and synthetic local data |
 | [Design](DESIGN.md), [Notice](NOTICE.md), [License](LICENSE) | Rights and design |
 | [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md), [Conduct](CODE_OF_CONDUCT.md), [Changelog](CHANGELOG.md) | Meaningful maintenance |
 
 No real health, clinical or relationship assessment, actual personal data, bookings, communications, navigation, targeting, harmful guidance, audio/music, or actual file export performed by this audit.
+
+## Verified distribution
+
+The [release inventory](docs/STAGING-INVENTORY.md) records 24 public GitHub package versions and named prereleases (23 controls plus umbrella) with 72 matching release attachments; 48 npm scope-specific archives are prepared offline, not submitted.
+
+    npm install @brajesh31-dev/ramparts-of-ice-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+
+### Public versioned downloads
+
+[Umbrella v0.1.0 archive](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui/releases/download/v0.1.0/brajesh31-dev-ramparts-of-ice-fan-ui-0.1.0.tgz) · [Project Board v0.1.0 archive](https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui/releases/download/project-board-v0.1.0/brajesh31-dev-ramparts-project-board-0.1.0.tgz). Both downloaded without authentication, matched their recorded SHA-256, and installed independently in clean offline consumers with scripts disabled. GitHub Packages may require registry authentication; use versioned release links rather than Latest for previews.
