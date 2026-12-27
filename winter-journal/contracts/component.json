@@ -1,0 +1,74 @@
+{
+  "component": "winter-journal",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-winter-journal",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "date": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-23"
+      }
+    },
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "value": "Snow at the window",
+        "maxlength": "40"
+      }
+    },
+    "body": {
+      "tag": "textarea",
+      "attributes": {
+        "rows": "3",
+        "maxlength": "220"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "export": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "notes": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "date": "read fictional date on Save",
+    "title": "read trimmed neutral title",
+    "body": "read trimmed neutral note",
+    "save": "click: add or edit local ID",
+    "undo": "click: restore latest removed entry",
+    "export": "click: existing local JSON request"
+  },
+  "runtime": "winter-journal.js",
+  "illustration": "assets/winter-journal.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
