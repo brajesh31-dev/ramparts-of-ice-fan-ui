@@ -1,0 +1,5 @@
+# Original-code and source illustration notice
+
+The Ramparts of Ice fan UI is independent and unofficial, not endorsed by anime rights holders. Original software MIT only; underlying franchise IP and original fan-inspired illustrations are excluded from software redistribution grant. Existing 26 WebPs and hero remain in source gallery.
+
+Proposed strict v0.1.0: 23 eligible audited original JS/CSS plus umbrella, approved code docs/license/metadata. Team Roles/Club Roster held because named source JS; no runtime alteration to make eligible. No HTML, artwork including replacement SVG, examples/new source declarations, named franchise values, media/audio or tooling. Host supplies cleared presentation and compatible markup. No public release/package available solely because version exists in manifest; actual npm staging deferred. No real clinical/profiling/booking/communications, weather, navigation or targeting, harmful guidance or audio. [Security](SECURITY.md), [Packages](docs/PACKAGES.md).
