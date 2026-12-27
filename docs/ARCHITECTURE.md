@@ -14,6 +14,6 @@ School records: Library Browser fixed invented catalog/search/shelf/sort, Librar
 
 Winter puzzles: Snowflake Maker decorative repeated SVG, Snow Pattern Grid row/column clue totals, Winter Memory reveal/match/hide, Temperature Card encoded arithmetic and decorative clamped bar, Snowy Route Map fixed cartoon graph hop count only. No measurement, weather, geographic navigation/targeting or physical safety claims.
 
-## Candidate consumer
+## Code-only consumer
 
 23 eligible original JS/CSS pairs plus umbrella; source-only Team Roles/Club Roster. No HTML, images, examples or new source declarations. Compatible labels/IDs before deferred script in independent document, host-cleared presentation. Actual installed JS/CSS response paths and bytes verified; authorized source markup/art can be separate fixture outside archive only. No source fallback. See [Installation](INSTALLATION.md), [Packages](PACKAGES.md), [Privacy](../PRIVACY.md).
