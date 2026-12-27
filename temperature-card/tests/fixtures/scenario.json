@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "component": "temperature-card",
+  "scenario": "Source-specific Temperature Card native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "0.0\u00b0C \u00b7 32.0\u00b0F"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "ILLUSTRATIVE CONVERSION"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#value",
+        "value": "20"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "20.0\u00b0C \u00b7 68.0\u00b0F"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#switch"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "20.0\u00b0C \u00b7 68.0\u00b0F"
+        },
+        {
+          "kind": "value",
+          "selector": "#unit",
+          "expected": "F"
+        },
+        {
+          "kind": "value",
+          "selector": "#value",
+          "expected": "68"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#switch"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "20.0\u00b0C \u00b7 68.0\u00b0F"
+        },
+        {
+          "kind": "value",
+          "selector": "#unit",
+          "expected": "C"
+        },
+        {
+          "kind": "value",
+          "selector": "#value",
+          "expected": "20"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#unit",
+        "value": "F"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "-6.7\u00b0C \u00b7 20.0\u00b0F"
+        }
+      ]
+    }
+  ]
+}
