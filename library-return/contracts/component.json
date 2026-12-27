@@ -1,0 +1,80 @@
+{
+  "component": "library-return",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-library-return",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "date": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-23"
+      }
+    },
+    "days": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "7",
+          "label": "7 days"
+        },
+        {
+          "value": "14",
+          "label": "14 days"
+        },
+        {
+          "value": "21",
+          "label": "21 days"
+        }
+      ]
+    },
+    "renew": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "from": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "due": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "date": "input: fictional date field",
+    "days": "input: model duration choice",
+    "renew": "input: fixed extra toy days checkbox",
+    "save": "click: existing valid JSON request only"
+  },
+  "runtime": "library-return.js",
+  "illustration": "assets/library-return.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
