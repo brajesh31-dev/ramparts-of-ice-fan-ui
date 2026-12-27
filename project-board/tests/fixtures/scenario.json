@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "project-board",
+  "sourceSha256": "294db1153c8f5f68f562d6b12932e13b428616b74a8489951e03460a55163958",
+  "scenario": "Four fixed fictional tasks in Planned/Working/Finished. Clicking non-finished advances one stage and snapshots all tasks; Finished buttons disabled; Undo restores prior snapshot. Restore resets initial task stages and clears history. No real project assignment or workflow service.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/4 FINISHED"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Outline poster"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Outline poster"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 FINISHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 FINISHED"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
