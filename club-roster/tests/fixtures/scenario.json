@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "component": "club-roster",
+  "scenario": "Source-specific Club Roster native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1 ALIASES"
+    },
+    {
+      "kind": "count",
+      "selector": "#members .card",
+      "expected": 1
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper alias"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ALIASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ALIASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#members .card:last-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ALIASES"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ALIASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ALIASES"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Cannot restore duplicate alias."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#members .card:last-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ALIASES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 ALIASES"
+        },
+        {
+          "kind": "text",
+          "selector": "#members .card:last-child h3",
+          "expected": "Paper alias"
+        }
+      ]
+    }
+  ]
+}
