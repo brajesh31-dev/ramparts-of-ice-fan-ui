@@ -1,0 +1,7 @@
+# Native accessibility review
+
+Use native labels, button names, visible focus, text feedback, pressed/disabled state and readable status. Tab through gallery search/categories, Try button, standalone link and iframe. Keyboard Enter/Space, range/select and focus after redraw; source interaction tests are not comprehensive keyboard certification.
+
+Check Project Board moving buttons between columns, Team Roles reassignment and cap, timetable reserve/release, flashcard queue, timer state, checklist filter and add, deck reorder, roster remove/restore, locker token placement, journal edit/remove and grid redraw. Dynamic DOM may replace focused nodes; follow actual focus, do not assume preservation. Native date/time inputs and text outputs must remain usable with keyboard. Show validation and counts independent of color. Decorative temperature and map output are not actual measurement/navigation.
+
+At 930/390/320 CSS px check after interactions as well as initial overflow, long synthetic labels, 200% zoom/reflow, keyboard focus, contrast and reduced motion. Screen-reader and keyboard review separate from source pointer tests; no certification. Strict consumer supplies compatible markup/labels/art and independent test context. Report exact source SHA/archive digest, browser, viewport/assistive technology and expected/actual with synthetic data. [Testing](TESTING.md), [Support](../SUPPORT.md).
