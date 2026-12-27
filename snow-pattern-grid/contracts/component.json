@@ -1,0 +1,51 @@
+{
+  "component": "snow-pattern-grid",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-snow-pattern-grid",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "grid": {
+      "tag": "div",
+      "attributes": {
+        "class": "pixels"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "undo": "click: restore binary array",
+    "clear": "click: empty tiles/history"
+  },
+  "runtime": "snow-pattern-grid.js",
+  "illustration": "assets/snow-pattern-grid.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
