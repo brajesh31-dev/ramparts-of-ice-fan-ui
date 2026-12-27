@@ -1,0 +1,51 @@
+{
+  "component": "winter-memory",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-winter-memory",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "hide": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "board": {
+      "tag": "div",
+      "attributes": {
+        "class": "memory"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "hide": "click: clear two unmatched temporary open indices",
+    "reset": "click: fixed deck clear open/matched/attempts"
+  },
+  "runtime": "winter-memory.js",
+  "illustration": "assets/winter-memory.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
