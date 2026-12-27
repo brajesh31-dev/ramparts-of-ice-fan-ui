@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "component": "snowflake-maker",
+  "scenario": "Source-specific Snowflake Maker native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "6 SYMMETRIC BRANCHES"
+    },
+    {
+      "kind": "count",
+      "selector": "#branches g",
+      "expected": 6
+    },
+    {
+      "kind": "count",
+      "selector": "#branches line",
+      "expected": 18
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SYMMETRIC BRANCHES"
+        },
+        {
+          "kind": "count",
+          "selector": "#branches line",
+          "expected": 24
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#a391c6"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#branches g:first-child",
+          "name": "stroke",
+          "expected": "#a391c6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#length",
+        "value": "100"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SYMMETRIC BRANCHES"
+        },
+        {
+          "kind": "count",
+          "selector": "#branches g",
+          "expected": 8
+        }
+      ]
+    }
+  ]
+}
