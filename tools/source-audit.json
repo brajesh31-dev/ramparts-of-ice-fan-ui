@@ -1,0 +1,1367 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "repo": "brajesh31-dev/ramparts-of-ice-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "457d8cbffed9b0af455dbe694b6ff039c2e41ec5b61f272eab1b9bc05cce7ee7",
+  "umbrellaBaseName": "ramparts-of-ice-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "club-roster",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "club-roster/club-roster.js": "07e3a264a11cb87041a0c264e08ef61d2f55006a48d28721a53f7c5a793a328b",
+        "club-roster/club-roster.css": "b68052c299a380adc093c5013a298de7ab8a47a8bdc05d2c2802068c61533dc2"
+      }
+    },
+    {
+      "slug": "team-roles",
+      "reasons": [
+        "JS hardcodes named franchise characters. Entire original component stays source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "team-roles/team-roles.js": "ba2d7c763fe352571f233cedb0ad71f62049526f666e90a13f107d09406e5fe6",
+        "team-roles/team-roles.css": "78148a6fda21c2bff2ca2d3e4872161e095dde468f0d2b53e08e6af721040958"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "activity-poll",
+      "baseName": "ramparts-activity-poll",
+      "description": "Compare a fictional group’s preferences for three school activities using editable anonymous sample votes and a live tally; no collection of real personal data.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tally",
+          "element": "div"
+        },
+        {
+          "id": "winner",
+          "element": "p"
+        },
+        {
+          "id": "choice",
+          "element": "select",
+          "options": [
+            {
+              "value": "Art table"
+            },
+            {
+              "value": "Reading club"
+            },
+            {
+              "value": "Board game"
+            }
+          ]
+        },
+        {
+          "id": "vote",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "activity-poll/activity-poll.js": "c75dca381f0f286f2c0fb505d498aa6cfbf9d2cf2680647598a883cd791a4f0f",
+        "activity-poll/activity-poll.css": "70c27ec9daf6c29c4890a29492f95aa071511ca800d48a50170dfd7fd7f37a5c"
+      }
+    },
+    {
+      "slug": "assignment-checklist",
+      "baseName": "ramparts-assignment-checklist",
+      "description": "Create fictional class tasks and track completion, filter unfinished items and export the real checklist.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tasks",
+          "element": "div"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "1"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Review diagram",
+          "maxlength": "45"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "incomplete",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "assignment-checklist/assignment-checklist.js": "a203230ed5009fe2697f7564d067a246710fbaedcdeb915cf0561a343fe3a42f",
+        "assignment-checklist/assignment-checklist.css": "1a4b4b1fed57f81556cd2e499f3b6604c7d922f153ac0f67cbb7cace90ca8767"
+      }
+    },
+    {
+      "slug": "club-poster",
+      "baseName": "ramparts-club-poster",
+      "description": "Compose a fictional school club poster with heading, accent color and alignment; export the exact SVG layout.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "svg",
+          "viewbox": "0 0 300 240"
+        },
+        {
+          "id": "bg",
+          "element": "rect",
+          "width": "300",
+          "height": "240",
+          "fill": "#6b89b8"
+        },
+        {
+          "id": "title",
+          "element": "text",
+          "x": "150",
+          "y": "110",
+          "font-size": "24",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "date",
+          "element": "text",
+          "x": "150",
+          "y": "160",
+          "font-size": "16",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Art afternoon",
+          "maxlength": "20"
+        },
+        {
+          "id": "day",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#6b89b8"
+            },
+            {
+              "value": "#936f9d"
+            },
+            {
+              "value": "#a56864"
+            }
+          ]
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "middle"
+            },
+            {
+              "value": "start"
+            },
+            {
+              "value": "end"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "club-poster/club-poster.js": "111e6683b83aaa6f2af9648354c8d486fae59f224763ea79bda6337f807cb1f6",
+        "club-poster/club-poster.css": "3d6be99f895f19ab5b44d0305a8fba40bafe6b69d9602761aa44e5efc9fa3ac0"
+      }
+    },
+    {
+      "slug": "conversation-cards",
+      "baseName": "ramparts-conversation-cards",
+      "description": "Browse harmless neutral fictional prompts by category, move forward and back through the list, and save favorite prompts locally within the session.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "position",
+          "element": "small"
+        },
+        {
+          "id": "prompt",
+          "element": "h2"
+        },
+        {
+          "id": "favorites",
+          "element": "p"
+        },
+        {
+          "id": "category",
+          "element": "select",
+          "options": [
+            {
+              "value": "School"
+            },
+            {
+              "value": "Hobbies"
+            },
+            {
+              "value": "Weather"
+            }
+          ]
+        },
+        {
+          "id": "prev",
+          "element": "button"
+        },
+        {
+          "id": "next",
+          "element": "button"
+        },
+        {
+          "id": "favorite",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "conversation-cards/conversation-cards.js": "e4285d2e8ad019c165caafbb55ce1cd01aa5bc120a284d734ad8fb95403a3953",
+        "conversation-cards/conversation-cards.css": "6e0698ef27c3b527180e74bd455e746334a6b350e807195d40c631bffc861cc0"
+      }
+    },
+    {
+      "slug": "deadline-days",
+      "baseName": "ramparts-deadline-days",
+      "description": "Compare two chosen study dates with an exact calendar-day difference, handling overdue dates and leap years.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "from",
+          "element": "strong"
+        },
+        {
+          "id": "to",
+          "element": "strong"
+        },
+        {
+          "id": "difference",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "date",
+          "value": "2027-01-05"
+        },
+        {
+          "id": "swap",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "deadline-days/deadline-days.js": "1a2c5fefe180fd642dac323e7dd6128ae39a398f9da68bab626e16b5a2ac5b81",
+        "deadline-days/deadline-days.css": "71550223d700918ad5f0c5266071bade9634d2c94586791f3eb2627c8486460f"
+      }
+    },
+    {
+      "slug": "flashcard-review",
+      "baseName": "ramparts-flashcard-review",
+      "description": "Review fictional vocabulary flashcards, reveal the answer, mark understood or revisit, and show session completion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "index",
+          "element": "small"
+        },
+        {
+          "id": "term",
+          "element": "h2"
+        },
+        {
+          "id": "answer",
+          "element": "p"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "1"
+        },
+        {
+          "id": "reveal",
+          "element": "button"
+        },
+        {
+          "id": "known",
+          "element": "button"
+        },
+        {
+          "id": "again",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flashcard-review/flashcard-review.js": "c230e6092791c7066681e11a45791909ab38d6be3baccbc4852c183bfbc09c15",
+        "flashcard-review/flashcard-review.css": "70ea24256d3568c9e6527a1b2d3447987287d0b89b3edbe637a44fe049d427fe"
+      }
+    },
+    {
+      "slug": "icebreaker-deck",
+      "baseName": "ramparts-icebreaker-deck",
+      "description": "Build and reorder a small deck of fictional club conversation starters; hide or reveal answers and export the exact deck.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "deck",
+          "element": "div"
+        },
+        {
+          "id": "prompt",
+          "element": "input",
+          "value": "What should we draw?",
+          "maxlength": "90"
+        },
+        {
+          "id": "answer",
+          "element": "input",
+          "value": "A winter garden.",
+          "maxlength": "100"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "icebreaker-deck/icebreaker-deck.js": "9cf815100cf748674d0665e72ef030e80f858a6ce6662179ea66414e8d92b457",
+        "icebreaker-deck/icebreaker-deck.css": "9a5d91e705e145ae29ff3d96d2fea2ba24e8860fb1e25b3bde003b161d4588f1"
+      }
+    },
+    {
+      "slug": "library-browser",
+      "baseName": "ramparts-library-browser",
+      "description": "Search a fictional school library by title and shelf, sort by page count, and inspect the selected book’s details.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "detail",
+          "element": "p"
+        },
+        {
+          "id": "query",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "shelf",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Stories"
+            },
+            {
+              "value": "Study"
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "element": "select",
+          "options": [
+            {
+              "value": "title"
+            },
+            {
+              "value": "pages"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-browser/library-browser.js": "cc7f8895706a617f716bb1ea4bfe9a287eeda99111968ba0c6e97312e0e52479",
+        "library-browser/library-browser.css": "d6bc1895c57585e10e79d2a0cf38442b030bdac68401714591db531043fc00c8"
+      }
+    },
+    {
+      "slug": "library-return",
+      "baseName": "ramparts-library-return",
+      "description": "Calculate the fictional return deadline from a checkout date and selected loan duration, plus a modeled renewal, including leap-day and year rollover.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "from",
+          "element": "p"
+        },
+        {
+          "id": "due",
+          "element": "p"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "days",
+          "element": "select",
+          "options": [
+            {
+              "value": "7"
+            },
+            {
+              "value": "14"
+            },
+            {
+              "value": "21"
+            }
+          ]
+        },
+        {
+          "id": "renew",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "library-return/library-return.js": "48d2fab72f770afe736d732e1bffff130361c6ac5ecfb652db827fe8ff172011",
+        "library-return/library-return.css": "af37815db6642c2ea005e054e1e224ee5be26dbe916282be7e81302a017a588b"
+      }
+    },
+    {
+      "slug": "locker-kit",
+      "baseName": "ramparts-locker-kit",
+      "description": "Arrange fictional school-supply tokens in six locker slots, enforce unique item placement and undo the last change.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "locker",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Notebook"
+            },
+            {
+              "value": "Pencil case"
+            },
+            {
+              "value": "Art folder"
+            },
+            {
+              "value": "Library book"
+            },
+            {
+              "value": "Lunch bag"
+            },
+            {
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "locker-kit/locker-kit.js": "5e11769539aa1450feb37ad3f5173fcece01ce0ea76d846a411a500f1c9fa362",
+        "locker-kit/locker-kit.css": "c6c76cee6ac8e1d4d41c86b2458613a116bd5b548b3a24019d0fad8d1ef97fb3"
+      }
+    },
+    {
+      "slug": "meeting-overlap",
+      "baseName": "ramparts-meeting-overlap",
+      "description": "Check a fictional study meeting’s start and duration against fixed classroom events, calculating exact intersecting time intervals.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "events",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "12:15"
+        },
+        {
+          "id": "duration",
+          "element": "input",
+          "type": "range",
+          "value": "60",
+          "min": "15",
+          "max": "120",
+          "step": "15"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "meeting-overlap/meeting-overlap.js": "502cddbb2232510b80b3a3e4d7dc7a1388bedbafa3a03023019615bc9fdfe2b6",
+        "meeting-overlap/meeting-overlap.css": "088ead89fd9d714a28a9159b73bb2dfc789eadf7945c0c2533306792b5fb51fa"
+      }
+    },
+    {
+      "slug": "project-board",
+      "baseName": "ramparts-project-board",
+      "description": "Move fictional group-project tasks across planned, working and finished columns, keep completed counts and undo the last move.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "project-board/project-board.js": "294db1153c8f5f68f562d6b12932e13b428616b74a8489951e03460a55163958",
+        "project-board/project-board.css": "5129e26c6e271b06ad83c61b5ad1011a7a74d7800e5c6206f606751648324ec7"
+      }
+    },
+    {
+      "slug": "reading-tabs",
+      "baseName": "ramparts-reading-tabs",
+      "description": "Mark a current reading location in a fictional notebook with three named chapter tabs, jump to saved points and export them.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tabs",
+          "element": "div"
+        },
+        {
+          "id": "page-label",
+          "element": "p"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "range",
+          "value": "25",
+          "min": "1",
+          "max": "100"
+        },
+        {
+          "id": "tab",
+          "element": "select",
+          "options": [
+            {
+              "value": "Blue"
+            },
+            {
+              "value": "Peach"
+            },
+            {
+              "value": "Lavender"
+            }
+          ]
+        },
+        {
+          "id": "mark",
+          "element": "button"
+        },
+        {
+          "id": "jump",
+          "element": "button"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "reading-tabs/reading-tabs.js": "292a6dfad2d0217cd3106535ef922666a2387a3ff640aef31afcf820f10f3a63",
+        "reading-tabs/reading-tabs.css": "42e36b05b5348ab310c82bf74893889a524c7a34006469e2973d8241c066dc12"
+      }
+    },
+    {
+      "slug": "school-note",
+      "baseName": "ramparts-school-note",
+      "description": "Compose fictional school stationery, adjust type size and alignment, and download actual plain text; no messaging or real contact.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "note",
+          "element": "article"
+        },
+        {
+          "id": "heading",
+          "element": "h2"
+        },
+        {
+          "id": "body",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "School club reminder",
+          "maxlength": "35"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "160",
+          "value": "Remember the drawing pencils."
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "18",
+          "min": "14",
+          "max": "28"
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "left"
+            },
+            {
+              "value": "center"
+            },
+            {
+              "value": "right"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-note/school-note.js": "8762cf2d88cfb740246759ca13e1925946e9b0b627e2082d173e1dff80e82c95",
+        "school-note/school-note.css": "4f8ad512eaa022ff7cccddf39735ba99646e47cd0c99fbb5d047bb96efefe3f3"
+      }
+    },
+    {
+      "slug": "snow-pattern-grid",
+      "baseName": "ramparts-snow-pattern-grid",
+      "description": "Fill a 4×4 pixel pattern by matching model row and column totals; undo any edit and verify a completed solution.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "grid",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "snow-pattern-grid/snow-pattern-grid.js": "7007d98950113395248f132847f2479691d0df6b03e9a410c74c03f189eafb4c",
+        "snow-pattern-grid/snow-pattern-grid.css": "196f6d01c028b88e707417efc0d58a650b137f0eae6a299cf125a826341c3620"
+      }
+    },
+    {
+      "slug": "snowflake-maker",
+      "baseName": "ramparts-snowflake-maker",
+      "description": "Create a simple decorative snowflake by rotating symmetric branches and vary branch count and length; export an original vector design.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "flake",
+          "element": "svg",
+          "viewbox": "0 0 280 280"
+        },
+        {
+          "id": "branches",
+          "element": "g"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "4",
+          "max": "10"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "range",
+          "value": "90",
+          "min": "50",
+          "max": "110"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#668fbc"
+            },
+            {
+              "value": "#a391c6"
+            },
+            {
+              "value": "#c88992"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "snowflake-maker/snowflake-maker.js": "50508417b23103da32eb8d22f9b7547651396dca1b5229c90fed93b5c2689884",
+        "snowflake-maker/snowflake-maker.css": "bf44dc4ee87acb6967c3d51b12b6c9c8124073c35c721e065a3ab227c4b64b4c"
+      }
+    },
+    {
+      "slug": "snowy-route-map",
+      "baseName": "ramparts-snowy-route-map",
+      "description": "Find the fewest-hop route between fictional school landmarks on an illustrative map and close a hallway to see a different route.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "map",
+          "element": "svg",
+          "viewbox": "0 0 320 240"
+        },
+        {
+          "id": "edges",
+          "element": "g"
+        },
+        {
+          "id": "nodes",
+          "element": "g"
+        },
+        {
+          "id": "route",
+          "element": "p"
+        },
+        {
+          "id": "from",
+          "element": "select",
+          "options": [
+            {
+              "value": "Gate"
+            },
+            {
+              "value": "Hall"
+            },
+            {
+              "value": "Library"
+            },
+            {
+              "value": "Club"
+            },
+            {
+              "value": "Classroom"
+            }
+          ]
+        },
+        {
+          "id": "to",
+          "element": "select",
+          "options": [
+            {
+              "value": "Classroom"
+            },
+            {
+              "value": "Gate"
+            },
+            {
+              "value": "Hall"
+            },
+            {
+              "value": "Library"
+            },
+            {
+              "value": "Club"
+            }
+          ]
+        },
+        {
+          "id": "closed",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "snowy-route-map/snowy-route-map.js": "88ec398b1edd8871f558b49bf3dc9e7d2f64de3fc32c6f55c216a51b3e3e85e6",
+        "snowy-route-map/snowy-route-map.css": "97c6b3c31395b8866969f9f46a5949c64d73ae40bcc399569424d177891465d5"
+      }
+    },
+    {
+      "slug": "study-segments",
+      "baseName": "ramparts-study-segments",
+      "description": "Record completed model study blocks for three subjects, show per-subject and total progress, and undo the most recent block.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "subjects",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "p"
+        },
+        {
+          "id": "subject",
+          "element": "select",
+          "options": [
+            {
+              "value": "Math"
+            },
+            {
+              "value": "English"
+            },
+            {
+              "value": "Art"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-segments/study-segments.js": "f9868b89047f317ec3011b081229496e68fc7a55eee2661f4675defda422dda6",
+        "study-segments/study-segments.css": "a5eb3d41c33c229df11a1875701740e3ca5356a94404987f593e9b51b4c0fb0a"
+      }
+    },
+    {
+      "slug": "study-timer",
+      "baseName": "ramparts-study-timer",
+      "description": "Use a local model study timer with start, pause and reset, showing remaining time and a real progress ring.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "ring",
+          "element": "circle",
+          "transform": "rotate(-90 110 110)",
+          "cx": "110",
+          "cy": "110",
+          "r": "90",
+          "fill": "none",
+          "stroke": "#d99a9e"
+        },
+        {
+          "id": "readout",
+          "element": "text",
+          "x": "110",
+          "y": "120",
+          "fill": "#425c81",
+          "font-size": "32",
+          "text-anchor": "middle"
+        },
+        {
+          "id": "duration",
+          "element": "select",
+          "options": [
+            {
+              "value": "30"
+            },
+            {
+              "value": "60"
+            },
+            {
+              "value": "120"
+            }
+          ]
+        },
+        {
+          "id": "start",
+          "element": "button"
+        },
+        {
+          "id": "pause",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-timer/study-timer.js": "5a8dd19a5390392390a6e0763a7c021154dd44a5baeefc339b0c7fc5f70b27c6",
+        "study-timer/study-timer.css": "0bfb8499a8e5ada52455c1cf099d1aaa600b881ea84aa3f5b1f3ecd0b66f6365"
+      }
+    },
+    {
+      "slug": "study-timetable",
+      "baseName": "ramparts-study-timetable",
+      "description": "Reserve a fictional weekly study slot and release it, with real duplicate-slot validation.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "week",
+          "element": "div"
+        },
+        {
+          "id": "day",
+          "element": "select",
+          "options": [
+            {
+              "value": "Mon"
+            },
+            {
+              "value": "Tue"
+            },
+            {
+              "value": "Wed"
+            },
+            {
+              "value": "Thu"
+            },
+            {
+              "value": "Fri"
+            }
+          ]
+        },
+        {
+          "id": "period",
+          "element": "select",
+          "options": [
+            {
+              "value": "Lunch"
+            },
+            {
+              "value": "After class"
+            }
+          ]
+        },
+        {
+          "id": "subject",
+          "element": "select",
+          "options": [
+            {
+              "value": "Math"
+            },
+            {
+              "value": "Art"
+            },
+            {
+              "value": "English"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-timetable/study-timetable.js": "52e9a25a21d4e81c4b356f8a4c349a9eafa53cf6af56cdd9f487e985a8c0f913",
+        "study-timetable/study-timetable.css": "28d98873ad80471c1fb5dcec49c94d5539dea6cf872a38212b4fda8ad4af8760"
+      }
+    },
+    {
+      "slug": "temperature-card",
+      "baseName": "ramparts-temperature-card",
+      "description": "Convert a chosen illustrative Celsius or Fahrenheit value using exact arithmetic and update the model thermometer; not a real weather reading.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "thermometer",
+          "element": "svg",
+          "viewbox": "0 0 220 240"
+        },
+        {
+          "id": "fill",
+          "element": "rect",
+          "x": "103",
+          "width": "14",
+          "fill": "#d3999e"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "value",
+          "element": "input",
+          "type": "range",
+          "value": "0",
+          "min": "-20",
+          "max": "40"
+        },
+        {
+          "id": "unit",
+          "element": "select",
+          "options": [
+            {
+              "value": "C"
+            },
+            {
+              "value": "F"
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "temperature-card/temperature-card.js": "7d33252ae703e47ee82918b71a89b9fdbdf8372ef22afa98a8396a3323c21816",
+        "temperature-card/temperature-card.css": "681062af76c7b917e20828d84b66c639d80075355c933aaa0fc3c27577aeb7f8"
+      }
+    },
+    {
+      "slug": "winter-journal",
+      "baseName": "ramparts-winter-journal",
+      "description": "Create and edit fictional journal entries, remove and restore them, then export a local structured record. The session is not shared or stored online.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-23"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Snow at the window",
+          "maxlength": "40"
+        },
+        {
+          "id": "body",
+          "element": "textarea",
+          "rows": "3",
+          "maxlength": "220",
+          "value": "The classroom window looked quiet."
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "winter-journal/winter-journal.js": "7ae2123cbea2430b8a68c0ef5d952776cc79e834acddcf5ac3d0fe961ba8dee2",
+        "winter-journal/winter-journal.css": "41cfd5226733bbdfa47aa4465dd2acc3f2081a125783777a736b5f41e4c599cc"
+      }
+    },
+    {
+      "slug": "winter-memory",
+      "baseName": "ramparts-winter-memory",
+      "description": "Find matching fictional winter symbols by revealing pairs, count attempts and preserve matched cards until reset.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "board",
+          "element": "div"
+        },
+        {
+          "id": "result",
+          "element": "p"
+        },
+        {
+          "id": "hide",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "winter-memory/winter-memory.js": "64f03fffa35794f8ec17cdebce17db6a5108c4934d8ea9af0430dfec3147268a",
+        "winter-memory/winter-memory.css": "c97dfcbe5f82faed8bd5d91b5fa508e59a2c20ef3dcef55ca60bbf73da093a5a"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Only neutral fictional winter school diary, paper craft, local study and toy geometry labels. Snowy Route Map is a fixed toy graph; Conversation Cards song prompt is text only; Temperature Card is educational conversion only; no real weather, health, navigation, reservations or messages. Original JS/CSS stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
