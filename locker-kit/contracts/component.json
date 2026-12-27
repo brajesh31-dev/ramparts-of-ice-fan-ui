@@ -1,0 +1,76 @@
+{
+  "component": "locker-kit",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-locker-kit",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "item": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Notebook",
+          "label": "Notebook"
+        },
+        {
+          "value": "Pencil case",
+          "label": "Pencil case"
+        },
+        {
+          "value": "Art folder",
+          "label": "Art folder"
+        },
+        {
+          "value": "Library book",
+          "label": "Library book"
+        },
+        {
+          "value": "Lunch bag",
+          "label": "Lunch bag"
+        },
+        {
+          "value": "",
+          "label": "Remove"
+        }
+      ]
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "locker": {
+      "tag": "div",
+      "attributes": {
+        "class": "locker"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "item": "read current native item/empty value on slot click",
+    "undo": "click: previous slot array",
+    "reset": "click: snapshot then clear all"
+  },
+  "runtime": "locker-kit.js",
+  "illustration": "assets/locker-kit.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
