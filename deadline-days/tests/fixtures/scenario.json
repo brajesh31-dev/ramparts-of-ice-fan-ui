@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "component": "deadline-days",
+  "sourceSha256": "1a2c5fefe180fd642dac323e7dd6128ae39a398f9da68bab626e16b5a2ac5b81",
+  "scenario": "Native two dates parsed UTC midnight difference. Positive remaining, negative overdue, equal Same day. Blank either sets Choose both dates before updating from/to/summary, previous date labels can remain. Swap exchanges raw dates. Fictional date arithmetic, not an actual deadline or reminder.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#difference",
+      "expected": "13 days remaining"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#swap"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "13 days overdue"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "Choose both dates."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#start",
+        "value": "2026-12-23"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#difference",
+          "expected": "Same day"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
