@@ -15,5 +15,6 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/ramparts-of-ice-fan-ui.git",
     "directory": "club-poster"
-  }
+  },
+  "private": true
 }
