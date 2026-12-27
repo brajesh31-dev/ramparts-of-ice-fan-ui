@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "component": "conversation-cards",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "conversation-cards.js",
+    "style": "conversation-cards.css",
+    "art": "assets/conversation-cards.webp",
+    "sha256": {
+      "index.html": "042299fbb99f346012ba38ca8c8eb29a7252da89026e1a17238369edef32f6b2",
+      "conversation-cards.js": "e4285d2e8ad019c165caafbb55ce1cd01aa5bc120a284d734ad8fb95403a3953",
+      "conversation-cards.css": "6e0698ef27c3b527180e74bd455e746334a6b350e807195d40c631bffc861cc0",
+      "assets/conversation-cards.webp": "dbfe65786f36c4186fe0f7b4f6bc8132eac25056c74579e76424fd171ea26be2"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-conversation-cards",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#category",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "category"
+      }
+    },
+    {
+      "selector": "#prev",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "prev"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "next"
+      }
+    },
+    {
+      "selector": "#favorite",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "favorite"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#prompt",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "prompt"
+      }
+    },
+    {
+      "selector": "#position",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "position"
+      }
+    },
+    {
+      "selector": "#favorites",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "favorites",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Three categories each three fixed neutral questions, category change resets index but preserves favorite Set; Prev/Next disabled boundaries, Favorite toggles exact prompt. Export local text array exists but not exercised. No actual message, responses or audio; music appears only as topic text in original source, not generated here."
+}
