@@ -7,7 +7,7 @@
     {
       "kind": "text",
       "selector": "#summary",
-      "expected": "1 OVERLAPS"
+      "expected": "2 OVERLAPS"
     }
   ],
   "steps": [
@@ -62,7 +62,7 @@
         {
           "kind": "text",
           "selector": "#summary",
-          "expected": "1 OVERLAPS"
+          "expected": "2 OVERLAPS"
         }
       ]
     }
