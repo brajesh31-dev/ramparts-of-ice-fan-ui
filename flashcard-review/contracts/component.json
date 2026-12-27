@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "component": "flashcard-review",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "flashcard-review.js",
+    "style": "flashcard-review.css",
+    "art": "assets/flashcard-review.webp",
+    "sha256": {
+      "index.html": "f6e185b9c76042716c5160ba1f1ecfcee586ddbd3e19a205530a4947c6895f09",
+      "flashcard-review.js": "c230e6092791c7066681e11a45791909ab38d6be3baccbc4852c183bfbc09c15",
+      "flashcard-review.css": "70ea24256d3568c9e6527a1b2d3447987287d0b89b3edbe637a44fe049d427fe",
+      "assets/flashcard-review.webp": "91fd7db659165cbb6705b3900bcab393dcae353062be8609ce435de5380eed7d"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-flashcard-review",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#reveal",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reveal"
+      }
+    },
+    {
+      "selector": "#known",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "known"
+      }
+    },
+    {
+      "selector": "#again",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "again"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#index",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "index"
+      }
+    },
+    {
+      "selector": "#term",
+      "domType": "HTMLHeadingElement",
+      "markupAttributes": {
+        "id": "term"
+      }
+    },
+    {
+      "selector": "#answer",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "answer",
+        "hidden": null
+      }
+    },
+    {
+      "selector": "#progress",
+      "domType": "HTMLProgressElement",
+      "markupAttributes": {
+        "id": "progress",
+        "max": "1"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed educational word cards, Reveal enables Understood/Review later. Understood shifts first into reviewed list; Review later rotates queue to end, no increment. Both hide answer. All reviewed disables reveals/actions; Restart returns original order. Benign vocabulary only, no practical lab instructions."
+}
