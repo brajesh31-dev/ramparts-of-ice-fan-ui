@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "component": "team-roles",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "team-roles.js",
+    "style": "team-roles.css",
+    "art": "assets/team-roles.webp",
+    "sha256": {
+      "index.html": "84ba4b84cb9488961474762a7b85a825e32c25649ab02758c61055f3fa26eaeb",
+      "team-roles.js": "ba2d7c763fe352571f233cedb0ad71f62049526f666e90a13f107d09406e5fe6",
+      "team-roles.css": "78148a6fda21c2bff2ca2d3e4872161e095dde468f0d2b53e08e6af721040958",
+      "assets/team-roles.webp": "02031c5a883dc4b8a7ab17a49d2b259a3e031a26d0cc94423f72217910851169"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-team-roles",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": null,
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "held source-only"
+  },
+  "controls": [
+    {
+      "selector": "#role",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "role"
+      }
+    },
+    {
+      "selector": "#person",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "person"
+      }
+    },
+    {
+      "selector": "#assign",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "assign"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#roles",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "roles",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional roles map to fixed franchise sample names. Assignment same role/person no-op; person may hold at most two roles; changing one role frees previous assignment, does not remove other roles. Accepted assignment snapshots whole map; Undo restores prior. Rejection leaves state/history unchanged. Held source-only due named runtime, no actual student allocation or role communication."
+}
