@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "component": "study-timer",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "study-timer.js",
+    "style": "study-timer.css",
+    "art": "assets/study-timer.webp",
+    "sha256": {
+      "index.html": "e1e3cc9fca0e9ccc39d0c90ef089490a7c91b96e64874500df50ffcbf8bdc2e3",
+      "study-timer.js": "5a8dd19a5390392390a6e0763a7c021154dd44a5baeefc339b0c7fc5f70b27c6",
+      "study-timer.css": "0bfb8499a8e5ada52455c1cf099d1aaa600b881ea84aa3f5b1f3ecd0b66f6365",
+      "assets/study-timer.webp": "402cc4655b1172ba99ce373f345a63dad65003255870c97cc00d942b8c257f9c"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-study-timer",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#duration",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "duration"
+      }
+    },
+    {
+      "selector": "#start",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "start"
+      }
+    },
+    {
+      "selector": "#pause",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "pause"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#ring",
+      "domType": "SVGCircleElement",
+      "markupAttributes": {
+        "id": "ring",
+        "cx": "110",
+        "cy": "110",
+        "r": "90",
+        "fill": "none",
+        "stroke": "#d99a9e",
+        "stroke-width": "14",
+        "transform": "rotate(-90 110 110)"
+      }
+    },
+    {
+      "selector": "#readout",
+      "domType": "SVGTextElement",
+      "markupAttributes": {
+        "id": "readout",
+        "x": "110",
+        "y": "120",
+        "text-anchor": "middle",
+        "font-size": "32",
+        "font-family": "monospace",
+        "font-weight": "700",
+        "fill": "#425c81"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Sample durations30/60/120 seconds; monotonic deadline while running, Pause stores remaining, reset restarts chosen duration without actual scheduling. Periodic visual tick 50ms continues even paused, readout rounds one decimal. Start and duration disabled while running, Pause disabled idle; zero COMPLETE. Visual only with no audio/notification. New fixture tests deterministic duration/reset, not wall-time timing."
+}
