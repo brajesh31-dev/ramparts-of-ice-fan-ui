@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "component": "assignment-checklist",
+  "sourceSha256": "a203230ed5009fe2697f7564d067a246710fbaedcdeb915cf0561a343fe3a42f",
+  "scenario": "Initial three tasks with one complete; Add trimmed nonempty name appends incomplete, duplicates allowed, input retained. Unfinished-only hides complete entries but summary/progress count all. Clear completion resets flags, keeps entries/filter. Explicit local JSON export handler exists, fixture never invokes. No real school records.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/3 COMPLETE"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "press",
+        "selector": "#incomplete",
+        "key": "Space"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 COMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 COMPLETE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 COMPLETE"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
