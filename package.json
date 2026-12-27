@@ -48,5 +48,6 @@
     "school-tools",
     "winter-puzzles",
     "accessibility"
-  ]
+  ],
+  "private": true
 }
