@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "study-timetable",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "study-timetable.js",
+    "style": "study-timetable.css",
+    "art": "assets/study-timetable.webp",
+    "sha256": {
+      "index.html": "5dd36857c74cc8c1bc234cee411e3055f335f75c6c22fab715815c1f36ec927c",
+      "study-timetable.js": "52e9a25a21d4e81c4b356f8a4c349a9eafa53cf6af56cdd9f487e985a8c0f913",
+      "study-timetable.css": "28d98873ad80471c1fb5dcec49c94d5539dea6cf872a38212b4fda8ad4af8760",
+      "assets/study-timetable.webp": "ff06bfde1df76a63179d94fdd63f4310c8fc6665a0723b7acc52c52eb5108892"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-study-timetable",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#day",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "day"
+      }
+    },
+    {
+      "selector": "#period",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "period"
+      }
+    },
+    {
+      "selector": "#subject",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "subject"
+      }
+    },
+    {
+      "selector": "#reserve",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reserve"
+      }
+    },
+    {
+      "selector": "#week",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "week",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#week",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "week",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Five days times two named periods; reserve chosen slot with selected subject, existing slot rejected and not overwritten. Clicking occupied generated button deletes mapped slot; open buttons disabled. Summary map size/10. Previous error status can remain after successful redraw; no actual scheduling or reservations."
+}
