@@ -1,8 +1,8 @@
 # Integrating Assignment Checklist
 
-Proposed strict v0.1.0 exact original JS/CSS plus software license/metadata only. No HTML, artwork, neutral substitutes, source-only types, examples, fixtures or media. Compatible authorized markup required; actual publication pending, public npm deferred.
+Verified GitHub strict v0.1.0 exact original JS/CSS plus software license/metadata only. No HTML, artwork, neutral substitutes, source-only types, examples, fixtures or media. Compatible authorized markup required; GitHub version and named prerelease separately verified; public npm deferred.
 
-Only after actual verified publication, visibility and authentication:
+With appropriate GitHub Packages authentication:
 
 ```sh
 npm install @brajesh31-dev/ramparts-assignment-checklist@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
