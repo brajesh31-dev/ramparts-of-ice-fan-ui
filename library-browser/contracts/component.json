@@ -1,0 +1,87 @@
+{
+  "component": "library-browser",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-library-browser",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "query": {
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    "shelf": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All"
+        },
+        {
+          "value": "Stories",
+          "label": "Stories"
+        },
+        {
+          "value": "Study",
+          "label": "Study"
+        }
+      ]
+    },
+    "order": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "title",
+          "label": "Title"
+        },
+        {
+          "value": "pages",
+          "label": "Pages"
+        }
+      ]
+    },
+    "clear": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "books": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "detail": {
+      "tag": "p",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "query": "input: literal title filter",
+    "shelf": "change: category filter",
+    "order": "change: sort displayed list",
+    "clear": "click: restore default fields/detail"
+  },
+  "runtime": "library-browser.js",
+  "illustration": "assets/library-browser.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
