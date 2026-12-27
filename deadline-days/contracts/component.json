@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "component": "deadline-days",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "deadline-days.js",
+    "style": "deadline-days.css",
+    "art": "assets/deadline-days.webp",
+    "sha256": {
+      "index.html": "d1346149996183bd0914429a2ff38e7c75693963239639cfd13827616b60b7ea",
+      "deadline-days.js": "1a2c5fefe180fd642dac323e7dd6128ae39a398f9da68bab626e16b5a2ac5b81",
+      "deadline-days.css": "71550223d700918ad5f0c5266071bade9634d2c94586791f3eb2627c8486460f",
+      "assets/deadline-days.webp": "c0bc8297a59d990c191fca9c69476eb1c3d7c0862e0fffa24f74b7a5ee772779"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-deadline-days",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "start",
+        "type": "date"
+      }
+    },
+    {
+      "selector": "#end",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "end",
+        "type": "date"
+      }
+    },
+    {
+      "selector": "#swap",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "swap"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#from",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "from"
+      }
+    },
+    {
+      "selector": "#to",
+      "domType": "HTMLElement",
+      "markupAttributes": {
+        "id": "to"
+      }
+    },
+    {
+      "selector": "#difference",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "difference",
+        "class": "display"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Native two dates parsed UTC midnight difference. Positive remaining, negative overdue, equal Same day. Blank either sets Choose both dates before updating from/to/summary, previous date labels can remain. Swap exchanges raw dates. Fictional date arithmetic, not an actual deadline or reminder."
+}
