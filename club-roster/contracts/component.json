@@ -1,0 +1,77 @@
+{
+  "component": "club-roster",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-club-roster",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "name": {
+      "tag": "input",
+      "attributes": {
+        "maxlength": "30"
+      },
+      "sourceDefaultPolicy": "Existing named preset omitted; held source-only control; fixture uses generic neutral alias."
+    },
+    "role": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Reader",
+          "label": "Reader"
+        },
+        {
+          "value": "Artist",
+          "label": "Artist"
+        },
+        {
+          "value": "Organizer",
+          "label": "Organizer"
+        }
+      ]
+    },
+    "add": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "undo": {
+      "tag": "button",
+      "attributes": {}
+    },
+    "save": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "members": {
+      "tag": "div",
+      "attributes": {
+        "class": "cards"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "name": "read trimmed fictional alias on Add",
+    "role": "read selected decorative role",
+    "add": "click: append if unique",
+    "undo": "click: restore removal if nonduplicate",
+    "save": "click: existing local JSON request"
+  },
+  "runtime": "club-roster.js",
+  "illustration": "assets/club-roster.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
