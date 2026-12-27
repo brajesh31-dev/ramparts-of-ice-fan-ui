@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "component": "conversation-cards",
+  "sourceSha256": "e4285d2e8ad019c165caafbb55ce1cd01aa5bc120a284d734ad8fb95403a3953",
+  "scenario": "Three categories each three fixed neutral questions, category change resets index but preserves favorite Set; Prev/Next disabled boundaries, Favorite toggles exact prompt. Export local text array exists but not exercised. No actual message, responses or audio; music appears only as topic text in original source, not generated here.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#favorites",
+      "expected": "0 favorites"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#favorite"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#favorites",
+          "expected": "1 favorites"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#position",
+          "expected": "2 / 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#category",
+        "value": "Weather"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#position",
+          "expected": "1 / 3"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#category",
+        "value": "School"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#favorites",
+          "expected": "1 favorites"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#favorite"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#favorites",
+          "expected": "0 favorites"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
