@@ -1,5 +1,23 @@
 # Snowy Route Map
 
+![Original fan-inspired decorative folio illustration](assets/snowy-route-map.webp)
+
 Find the fewest-hop route between fictional school landmarks on an illustrative map and close a hallway to see a different route.
 
-Open index.html directly or serve this folder. No runtime dependencies; local only. Original generated fan-inspired illustration; this unofficial project is not endorsed by rights holders. MIT covers original software, not anime IP or third-party artwork. Fictional educational UI with no clinical assessment, profiling or medical advice.
+[Usage](docs/usage.md) · [Native API](API.md) · [State and data](docs/data-contract.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md) · [Design tokens](docs/design-tokens.md) · [Troubleshooting](docs/troubleshooting.md)
+
+## Implemented model
+
+Fixed five invented school-label nodes with six undirected decorative graph connections. Native from/to select and closure flag update a fixed local toy graph; shows the chosen connected label sequence and hop count. Closing Gate–Hall removes only that abstract connection while drawing it dashed. Equal endpoints produce one label and zero hops. No real geography, navigation, targeting, trip planning or safe travel guidance.
+
+## Worked interaction
+
+Default fictional Gate/Classroom →Gate → Hall → Classroom ·2 hops. Toggle closure, local toy display changes to Gate → Library → Club → Classroom ·3 hops. Choose endpoint Gate (same as from), zero hops. These labels are not an actual school map or route.
+
+## Integration and rights
+
+Serve the [standalone page](index.html) with the exact [script](snowy-route-map.js), [stylesheet](snowy-route-map.css) and its source illustration path. This is a fictional independent winter school stationery and toy model interface, not an official product, real service, scientific calibration, weather forecast or navigation tool. Original software and illustration rights remain distinct. No personal data, network requests or durable storage are required for the original interaction. The module is a browser IIFE with document-wide selectors; no exported class, mount API, custom event or event.detail contract exists. MIT is for original code only ([LICENSE](LICENSE)). Source version and reserved package identity: `@brajesh31-dev/ramparts-snowy-route-map@0.1.0`. A separately reviewed code-only v0.1.0 candidate preserves original JS/CSS; the illustrated HTML, artwork, neutral SVG and source documentation/examples are excluded. New type-only selector documentation is not automatically shipped. Public npm submission remains deferred; no publication asserted.
+
+## Verification
+
+[Native contract](contracts/component.json), [type-only selectors](types/component.d.ts), [source-derived scenario](tests/fixtures/scenario.json) and [static test](tests/contract.test.cjs) accompany the original runtime. Static syntax and contract checks are not proof of browser behavior, contrast, accessibility or deployed status. The fixture describes expected actual native actions; browser installation/interaction checks are independent. No original source, artwork or export changed.
