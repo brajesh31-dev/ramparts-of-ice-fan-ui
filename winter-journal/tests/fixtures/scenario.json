@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "component": "winter-journal",
+  "scenario": "Source-specific Winter Journal native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ENTRIES"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Paper record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#body",
+        "value": "Small note."
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card h3",
+          "expected": "Paper record"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#notes .card button:first-of-type"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Save edit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Revised record"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Save edit"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card h3",
+          "expected": "Revised record"
+        },
+        {
+          "kind": "text",
+          "selector": "#save",
+          "expected": "Add entry"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#notes .card button:nth-of-type(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ENTRIES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 ENTRIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card h3",
+          "expected": "Revised record"
+        }
+      ]
+    }
+  ]
+}
