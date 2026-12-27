@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "reading-tabs",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "reading-tabs.js",
+    "style": "reading-tabs.css",
+    "art": "assets/reading-tabs.webp",
+    "sha256": {
+      "index.html": "111e286ac91a921d8eb68e68af2d5517e393b793b9984eeeabd206bff0f515ee",
+      "reading-tabs.js": "292a6dfad2d0217cd3106535ef922666a2387a3ff640aef31afcf820f10f3a63",
+      "reading-tabs.css": "42e36b05b5348ab310c82bf74893889a524c7a34006469e2973d8241c066dc12",
+      "assets/reading-tabs.webp": "e52feb631d2a7aa03ad0ca2cfc176a18d0eafda4b3f3a908ac38db9197949e45"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-reading-tabs",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#page",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "page",
+        "type": "range",
+        "min": "1",
+        "max": "100"
+      }
+    },
+    {
+      "selector": "#tab",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "tab"
+      }
+    },
+    {
+      "selector": "#mark",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "mark"
+      }
+    },
+    {
+      "selector": "#jump",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "jump"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tabs",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tabs"
+      }
+    },
+    {
+      "selector": "#page-label",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "page-label"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Current page1–100 and chosen color. Save sets one position per color, overwrites same-color position without increasing count. Jump disabled until selected tab saved; Jump changes current page only. Export local JSON color/page map (not exercised). No book data syncing or actual records."
+}
