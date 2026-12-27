@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "component": "project-board",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "project-board.js",
+    "style": "project-board.css",
+    "art": "assets/project-board.webp",
+    "sha256": {
+      "index.html": "f62a211b5c59e484a2850449eb70a1453cee544a577b3238b7947b0cad8e7858",
+      "project-board.js": "294db1153c8f5f68f562d6b12932e13b428616b74a8489951e03460a55163958",
+      "project-board.css": "5129e26c6e271b06ad83c61b5ad1011a7a74d7800e5c6206f606751648324ec7",
+      "assets/project-board.webp": "692f1989d00c585efe80dd82909fd363c1854f5203a1fb6bf7cf4ae5f3200de9"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-project-board",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "columns"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#board",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "board",
+        "class": "columns"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Four fixed fictional tasks in Planned/Working/Finished. Clicking non-finished advances one stage and snapshots all tasks; Finished buttons disabled; Undo restores prior snapshot. Restore resets initial task stages and clears history. No real project assignment or workflow service."
+}
