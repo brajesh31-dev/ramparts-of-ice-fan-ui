@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "component": "meeting-overlap",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "meeting-overlap.js",
+    "style": "meeting-overlap.css",
+    "art": "assets/meeting-overlap.webp",
+    "sha256": {
+      "index.html": "5bd1cce94f58a4630d0bb6b39757133d845fa0ac03f3f28abd12f788e7a2a145",
+      "meeting-overlap.js": "502cddbb2232510b80b3a3e4d7dc7a1388bedbafa3a03023019615bc9fdfe2b6",
+      "meeting-overlap.css": "088ead89fd9d714a28a9159b73bb2dfc789eadf7945c0c2533306792b5fb51fa",
+      "assets/meeting-overlap.webp": "c56087ee1db8f59718fdd045d3c604f65720af9204f15f6797507edfcf5320f0"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-meeting-overlap",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#start",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "start",
+        "type": "time"
+      }
+    },
+    {
+      "selector": "#duration",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "duration",
+        "type": "range",
+        "min": "15",
+        "max": "120",
+        "step": "15"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#events",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "events",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed three fictional time intervals. Start/duration computes strict overlap lo<hi for each interval and prints matching subset with exact shared range, count of overlapping intervals not minutes. Blank start returns unchanged, so prior results may stale. Touching endpoints not conflict. No actual calendars, coordination or scheduling."
+}
