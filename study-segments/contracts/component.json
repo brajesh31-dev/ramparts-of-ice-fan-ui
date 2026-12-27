@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "component": "study-segments",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "study-segments.js",
+    "style": "study-segments.css",
+    "art": "assets/study-segments.webp",
+    "sha256": {
+      "index.html": "b6f842937395c1eebb5f3b8c5da85660a70dc8b39e6171e293eeb55b85f37656",
+      "study-segments.js": "f9868b89047f317ec3011b081229496e68fc7a55eee2661f4675defda422dda6",
+      "study-segments.css": "a5eb3d41c33c229df11a1875701740e3ca5356a94404987f593e9b51b4c0fb0a",
+      "assets/study-segments.webp": "79f4cef9930ef30e9d2c85cbce96a461327e29f1b07431e7f9d1f1ee8171b027"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-study-segments",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#subject",
+      "domType": "HTMLSelectElement",
+      "markupAttributes": {
+        "id": "subject"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#subjects",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "subjects",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#total",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "total",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Fixed subject done/max pairs, complete one block of selected subject if below cap, accepted change snapshots data. Rejected full subject no history; Undo restores previous; Reset initial pairs/clears history. Percent rounded from global done/max. No actual curriculum or schedule."
+}
