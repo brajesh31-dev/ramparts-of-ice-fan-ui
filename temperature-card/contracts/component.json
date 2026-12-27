@@ -1,0 +1,80 @@
+{
+  "component": "temperature-card",
+  "baseline": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "package": "@brajesh31-dev/ramparts-temperature-card",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "value": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "-20",
+        "max": "40",
+        "value": "0"
+      }
+    },
+    "unit": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "C",
+          "label": "Celsius"
+        },
+        {
+          "value": "F",
+          "label": "Fahrenheit"
+        }
+      ]
+    },
+    "switch": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "thermometer": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 220 240"
+      }
+    },
+    "fill": {
+      "tag": "rect",
+      "attributes": {
+        "x": "103",
+        "width": "14",
+        "rx": "7",
+        "fill": "#d3999e"
+      }
+    },
+    "result": {
+      "tag": "p",
+      "attributes": {
+        "class": "display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "nativeHandlers": {
+    "value": "input: fictional numeric slider",
+    "unit": "change: reinterpret existing slider number",
+    "switch": "click: convert numerical representation preserving pair"
+  },
+  "runtime": "temperature-card.js",
+  "illustration": "assets/temperature-card.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
