@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "icebreaker-deck",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "icebreaker-deck.js",
+    "style": "icebreaker-deck.css",
+    "art": "assets/icebreaker-deck.webp",
+    "sha256": {
+      "index.html": "374c850ffe131eab70c3471be3c06474f42747686aa92b3805b73d14bde253f5",
+      "icebreaker-deck.js": "9cf815100cf748674d0665e72ef030e80f858a6ce6662179ea66414e8d92b457",
+      "icebreaker-deck.css": "9a5d91e705e145ae29ff3d96d2fea2ba24e8860fb1e25b3bde003b161d4588f1",
+      "assets/icebreaker-deck.webp": "0ae721c7722e355793a9d0a316113d3f80fadf048d0851a39ede349ecb7ad2a5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-icebreaker-deck",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#prompt",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "prompt",
+        "maxlength": "90"
+      }
+    },
+    {
+      "selector": "#answer",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "answer",
+        "maxlength": "100"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#deck",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "deck",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#deck",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "deck",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "One initial fictional card with hidden answer; Add requires trimmed nonempty prompt/response, unique monotonic ID, duplicates allowed. Reveal toggle state, Earlier swaps with prior except disabled first; Remove exact card, IDs not reused. Local Export maps prompt/response only, not order metadata/open/ID; fixture never downloads. No actual communication."
+}
