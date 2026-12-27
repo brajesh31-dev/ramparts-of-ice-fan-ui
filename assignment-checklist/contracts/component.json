@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "assignment-checklist",
+  "baselineCommit": "ca5823adb6b9300f9ac8a2c553f7da641d837752",
+  "source": {
+    "entry": "index.html",
+    "script": "assignment-checklist.js",
+    "style": "assignment-checklist.css",
+    "art": "assets/assignment-checklist.webp",
+    "sha256": {
+      "index.html": "294c9796e23dfe8ebd9979ce0485c790c7b6cfbdc99557e8ffefed3412c5f89e",
+      "assignment-checklist.js": "a203230ed5009fe2697f7564d067a246710fbaedcdeb915cf0561a343fe3a42f",
+      "assignment-checklist.css": "1a4b4b1fed57f81556cd2e499f3b6604c7d922f153ac0f67cbb7cace90ca8767",
+      "assets/assignment-checklist.webp": "060ea32c2cdf0732e7f2638304cc6af1d0d0ada31cf39a34405c8bf2875ba41f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/ramparts-assignment-checklist",
+    "sourceVersion": "0.1.0",
+    "version": "0.1.0",
+    "plannedCodeVersion": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified v0.1.0 publication"
+  },
+  "controls": [
+    {
+      "selector": "#name",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "name",
+        "maxlength": "45"
+      }
+    },
+    {
+      "selector": "#add",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "add"
+      }
+    },
+    {
+      "selector": "#incomplete",
+      "domType": "HTMLInputElement",
+      "markupAttributes": {
+        "id": "incomplete",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#tasks",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tasks",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#tasks",
+      "domType": "HTMLDivElement",
+      "markupAttributes": {
+        "id": "tasks",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#progress",
+      "domType": "HTMLProgressElement",
+      "markupAttributes": {
+        "id": "progress",
+        "max": "1"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "state": "Initial three tasks with one complete; Add trimmed nonempty name appends incomplete, duplicates allowed, input retained. Unfinished-only hides complete entries but summary/progress count all. Clear completion resets flags, keeps entries/filter. Explicit local JSON export handler exists, fixture never invokes. No real school records."
+}
