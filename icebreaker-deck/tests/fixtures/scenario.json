@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "icebreaker-deck",
+  "sourceSha256": "9cf815100cf748674d0665e72ef030e80f858a6ce6662179ea66414e8d92b457",
+  "scenario": "One initial fictional card with hidden answer; Add requires trimmed nonempty prompt/response, unique monotonic ID, duplicates allowed. Reveal toggle state, Earlier swaps with prior except disabled first; Remove exact card, IDs not reused. Local Export maps prompt/response only, not order metadata/open/ID; fixture never downloads. No actual communication.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1 CARDS"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 CARDS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Reveal 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#deck .card:nth-child(2) p",
+          "expected": "A winter garden."
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Earlier 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#deck .card:first-child h3",
+          "expected": "What should we draw?"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 CARDS"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
