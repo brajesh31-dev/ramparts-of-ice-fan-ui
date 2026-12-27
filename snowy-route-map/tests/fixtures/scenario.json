@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "component": "snowy-route-map",
+  "scenario": "Source-specific Snowy Route Map native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#route",
+      "expected": "Gate \u2192 Hall \u2192 Classroom \u00b7 2 hops"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "MODEL SCHOOL MAP"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#closed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate \u2192 Library \u2192 Club \u2192 Classroom \u00b7 3 hops"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#to",
+        "value": "Gate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate \u00b7 0 hops"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#closed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#route",
+          "expected": "Gate \u00b7 0 hops"
+        }
+      ]
+    }
+  ]
+}
