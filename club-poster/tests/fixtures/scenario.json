@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "component": "club-poster",
+  "scenario": "Source-specific Club Poster native DOM transitions",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "CLUB POSTER"
+    },
+    {
+      "kind": "attribute",
+      "selector": "#title",
+      "name": "text-anchor",
+      "expected": "middle"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": "Paper club"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title",
+          "expected": "Paper club"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "start"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#title",
+          "name": "x",
+          "expected": "24"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#date",
+          "name": "text-anchor",
+          "expected": "start"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "end"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#title",
+          "name": "x",
+          "expected": "276"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#date",
+          "name": "text-anchor",
+          "expected": "end"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#name",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#title",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "CLUB POSTER"
+        }
+      ]
+    }
+  ]
+}
